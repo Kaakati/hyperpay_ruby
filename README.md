@@ -15,7 +15,7 @@ HyperPay have been processing online payments since 2014. Today, HyperPay go bey
 
 ---
 
-- [HyperPay API Documentation](https://wordpresshyperpay.docs.oppwa.com/)
+- [HyperPay API Documentation](https://hyperpay.docs.oppwa.com/)
 - [PeachPayments API Documentation](https://peachpayments.docs.oppwa.com/)
 - [Installation](#installation)
 - [Configuration](#configuration)
